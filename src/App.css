@@ -1,0 +1,94 @@
+.app-contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px;
+}
+
+/* Reset básico */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Contenedor principal */
+div {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Inputs y select */
+input,
+select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Botón agregar */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Tarjetas de contacto */
+.tarjeta {
+  background: white;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Texto dentro de tarjetas */
+.tarjeta h3 {
+  margin: 0;
+}
+
+.tarjeta p {
+  margin: 5px 0;
+}
+
+/* Botón eliminar (más visible como peligro) */
+.tarjeta button {
+  background-color: #dc3545;
+  margin-top: 8px;
+}
+
+.tarjeta button:hover {
+  background-color: #a71d2a;
+}
+
+/* Contador */
+p {
+  text-align: center;
+  font-weight: bold;
+}
